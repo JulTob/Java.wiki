@@ -1,5 +1,13 @@
 Welcome to the Java wiki!
 ```java
+public class Main {
+  public static void main(String [] argv) {
+    System.out.println ("Hello World");
+    }
+  }
+```
+
+```java
 
 String greeting = "Hello";   //Strings
 System.out.print(greeting + " world");  //Concatenar y Print
