@@ -173,21 +173,6 @@ if (myString == null) {
 
 ---
 
-## Class Structure Template
-
-```java
-public class MyClass {
-
-    public static void main(String[] args) {
-
-        // Your code starts here
-
-    }
-
-}
-```
-
----
 
 ## How to Use This Wiki
 
