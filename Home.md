@@ -46,29 +46,6 @@ Key ideas:
 
 ---
 
-## Variables and Basic Types
-
-Java is strongly typed. Every variable has a declared type.
-
-```java
-String greeting = "Hello";     // Text
-int myNumber = 4;              // Integer
-double myDouble = 3.21;        // Decimal number
-
-System.out.print(greeting + " world");
-```
-
-Common primitive types:
-
-- `int` → integers
-- `double` → decimal numbers
-- `boolean` → true/false
-- `char` → single character
-
-Objects like `String` are reference types.
-
----
-
 ## Arithmetic and Operators
 
 ```java
